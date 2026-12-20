@@ -75,3 +75,15 @@ footer{background:var(--dk);color:var(--dkink);padding:44px 0 30px}
 .mono{font:400 52px var(--serif);color:var(--gold)}
 @media(max-width:760px){.fg{grid-template-columns:1fr 1fr}.fg>:first-child{grid-column:1/-1}}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.creator-credit {text-align: center;
+padding: 20px;
+border-top: 1px solid #888;
+margin-top: 20px;}
+.creator-credit a
+{color: #8b7cff;
+font-weight: bold;
+text-decoration: none;}
+.creator-credit a:hover
+{text-decoration: underline;}
+.creator-credit p
+{margin: 5px;}
